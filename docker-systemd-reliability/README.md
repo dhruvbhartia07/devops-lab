@@ -88,7 +88,7 @@ This experiment is part of understanding:
 > Where Docker + systemd works well
 > and where it starts to fall short
 
-(Linked write-up: <add-blog-link-here>)
+(Linked write-up: [I used to think Docker + systemd was enough](https://blog.dhruvbhartia.com/i-used-to-think-docker-systemd-was-enough))
 
 ---
 
