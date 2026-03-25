@@ -2,7 +2,7 @@
 
 This experiment tries to answer a simple question:
 
-> If Docker packages the app and systemd keeps it running is that enough?
+> If Docker packages the app and systemd keeps it running.. is that enough?
 
 ---
 
@@ -23,12 +23,13 @@ This experiment tries to answer a simple question:
 
 ## Usage
 
-I have attached the Dockerfile with the code, so you can build from scratch if dont want to use existing setup.
+The repo also includes a Dockerfile, so you can build the image yourself if you don't want to use the pre-built one.
 
 ### Start the experiment
 
 ```bash
-chmod 744 setup.sh
+curl -O https://raw.githubusercontent.com/dhruvbhartia07/devops-lab/refs/heads/main/docker-systemd-reliability/setup.sh
+chmod +x setup.sh
 ./setup.sh up
 ```
 
@@ -38,7 +39,8 @@ This will:
 * run the container
 * ensure it restarts on failure
 
-Note: The script uses a pre-built image for demo, if you have custom image, you can use as below
+Note: The script uses a pre-built image by default.
+You can pass a custom image:
 
 ```bash
 ./setup.sh up <image-name>
@@ -68,7 +70,7 @@ This will:
 ## What to observe
 
 * Access the app on: http://localhost:3000
-* After few attempts it will crash and auto restart.
+* After a few attempts, the app will crash and auto-restart.
 * Check logs:
 
 ```bash
